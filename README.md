@@ -133,6 +133,13 @@ void main(void)
 | Released | LOW | LOW | OFF |
 | Pressed | HIGH | HIGH | ON |
 
+### Stage 1: Button Released (OFF):
+<img width="1312" height="594" alt="AT89C51 Proteus1" src="https://github.com/user-attachments/assets/2adb8c6c-ff94-4204-a662-0e4fd2c6a6f4" />
+
+### Stage 2: Button Pressed (ON):
+<img width="1312" height="593" alt="AT89C51 Proteus" src="https://github.com/user-attachments/assets/f26889e0-9d7b-4d13-8e7b-f9c33bdd046a" />
+
+
 ## Applications
 
 - Security alarm systems
